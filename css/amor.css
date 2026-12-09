@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F7EFE5;
+    color: #2F3E2E;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    margin-top: 0;
+}
+
+h1 { font-size: 38px; }
+h2 { font-size: 30px; }
+h3 { font-size: 22px; }
+
+header, footer {
+    background-color: #2F3E2E;
+    color: #F6C9CF;
+    padding: 20px;
+    text-align: center;
+}
+
+header, nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header a, footer a {
+    color: #F6C9CF;
+    text-decoration: none;
+}
+
+header a:hover, footer a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.rosa { background-color: #F6C9CF; }
+.verde { background-color: #4A5D3F; color: #FFF9EB; }
+.salvia { background-color: #E4E8D8; }
+
+.grupo {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.texto-historia {
+    max-width: 380px;
+    margin: auto 0;
+}
+
+.polaroid {
+    background-color: #FFFCF5;
+    color: #2F3E2E;
+    padding: 12px;
+    width: 200px;
+    max-width: 85%;
+    margin: 15px auto;
+    box-shadow: 0 4px 10px #00000020;
+}
+
+.polaroid img { width: 100%; }
+.polaroid figcaption { font-style: italic; font-size: 14px; }
+
+.botao {
+    display: inline-block;
+    background-color: #4A5D3F;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 12px 22px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.botao:hover { background-color: #2F3E2E; }
+
+.papel {
+    background-color: #FFF9EB;
+    color: #2F3E2E;
+    padding: 20px;
+    max-width: 450px;
+    margin: 20px auto;
+    border-radius: 8px;
+    font-style: italic;
+}
+
+details {
+    width: 230px;
+    max-width: 100%;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+summary img {
+    display: block;
+    width: 160px;
+    max-width: 100%;
+    margin: 0 auto 8px;
+}
+
+summary:hover { text-decoration: underline; }
+
+ul {
+    display: inline-block;
+    text-align: left;
+    padding-left: 24px;
+}

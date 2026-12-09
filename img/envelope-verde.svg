@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 135">
+  <path d="M10 52 L90 8 L170 52 V124 H10Z" fill="#A8B89A" stroke="#526648" stroke-width="1.5"/>
+  <rect x="30" y="14" width="120" height="80" rx="5" fill="#FFF9EB" stroke="#D6C7B3"/>
+  <text x="90" y="39" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#4A5D3F">Para você</text>
+  <path d="M55 50 H125 M62 58 H118" stroke="#D6C7B3"/>
+  <path d="M10 52 L90 94 L170 52 V124 H10Z" fill="#83966C" stroke="#526648" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M10 124 L90 82 L170 124" fill="#A8B89A" stroke="#526648" stroke-width="1.5"/>
+  <circle cx="90" cy="88" r="13" fill="#A85265"/>
+  <path d="M90 96 C72 84 83 77 90 85 C97 77 108 84 90 96Z" fill="#F6C9CF"/>
+</svg>
